@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://services.jglapps.com/sitemap.xml
